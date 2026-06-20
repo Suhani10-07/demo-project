@@ -5,7 +5,7 @@
 
 export const storyMeta = {
   // ✏️ Replace with your story title
-  title: "Season One",
+  title: "Riya-Aditya",
   // ✏️ Replace with your names
   subtitle: "A love story told in chapters",
   // ✏️ Replace with the year your story began
